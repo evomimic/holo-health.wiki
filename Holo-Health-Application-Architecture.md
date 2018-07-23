@@ -13,7 +13,7 @@ This document presents a high-level view of an _Application Architecture_ that s
 
 
 # High-Level Application Architecture
-
+ The following figure 
 
 
 # Applications
@@ -31,6 +31,9 @@ is a private (* but shareable) container of Health Information (any health reque
 * may be shared under an Agreement that specifies the authorities and responsibilities of each Party to the agreement. The Agreement may also specify some reciprocal value flow (i.e., people may get paid for sharing HealthCards with others).
 * Are protected such that only authorized users under a valid agreement have access to the HealthCard.
 * Have an audit trail of all accesses to that health card.
+
+The following figure shows an example deployment architecture for an instance of the _Personal Health Vault_ (phv) app.
+![PHV Application Architecture Example](https://github.com/evomimic/holo-health/blob/master/images/holo-health%20app%20architecture.jpg)
 
 ## Health Services Market App
 
