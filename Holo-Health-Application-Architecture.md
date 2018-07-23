@@ -13,7 +13,10 @@ This document presents a high-level view of an _Application Architecture_ that s
 
 
 # High-Level Application Architecture
- The following figure 
+ The following figure depicts a high-level view of the Empowered Health Market Application Architecture. 
+![Empowered Health Application Architecture](https://github.com/evomimic/holo-health/blob/master/images/holo-health%20app%20architecture.jpg) 
+**_Figure 1. Empowered Health Ecosystem Application Architecture_**
+
 
 
 # Applications
@@ -33,7 +36,6 @@ is a private (* but shareable) container of Health Information (any health reque
 * Have an audit trail of all accesses to that health card.
 
 The following figure shows an example deployment architecture for an instance of the _Personal Health Vault_ (phv) app.
-![PHV Application Architecture Example](https://github.com/evomimic/holo-health/blob/master/images/holo-health%20app%20architecture.jpg)
 
 ## Health Services Market App
 
