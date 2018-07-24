@@ -15,7 +15,7 @@ This document presents a high-level view of an _Application Architecture_ that s
 
 # High-Level Application Architecture
  The following figure depicts a high-level view of the _Empowered Health Market Application Architecture_. 
-![Empowered Health Application Architecture](https://github.com/evomimic/holo-health/blob/master/images/holo-health%20app%20architecture.jpg) 
+![Empowered Health Application Architecture](https://github.com/evomimic/holo-health/blob/master/images/holo-health%20app%20architecture.png)
 **_Figure 1. Empowered Health Ecosystem Application Architecture_**
 
 Figure 1 shows four types of _holochain applications_:
